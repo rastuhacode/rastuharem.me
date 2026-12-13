@@ -115,6 +115,8 @@ export default defineNuxtConfig({
     ],
     strategy: "prefix_except_default",
     defaultLocale: "en",
+    // Netlify serves prerendered pages at /path/ and redirects /path there.
+    trailingSlash: true,
     skipSettingLocaleOnNavigate: true,
   },
   sitemap: { zeroRuntime: true },
