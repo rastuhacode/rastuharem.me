@@ -42,7 +42,6 @@
   "devDependencies": {
     "@iconify-json/lucide": "catalog:build",
     "@iconify-json/simple-icons": "catalog:build",
-    "@iconify-json/twemoji": "catalog:build",
     "@nuxt/content": "catalog:build",
     "@nuxt/eslint": "catalog:dev",
     "@nuxt/icon": "catalog:build",

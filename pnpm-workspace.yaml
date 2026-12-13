@@ -16,7 +16,6 @@ catalogs:
   build:
     "@iconify-json/lucide": ^1.2.150
     "@iconify-json/simple-icons": ^1.2.101
-    "@iconify-json/twemoji": ^1.2.5
     "@nuxt/content": ^3.16.2
     "@nuxt/icon": ^2.6.2
     "@nuxt/image": ^2.2.1
