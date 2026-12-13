@@ -6,8 +6,6 @@ const props = withDefaults(defineProps<
   PrimitiveProps & { class?: HTMLAttributes["class"] }
 >(), { as: "button", class: "" });
 
-const { locale } = useI18n();
-
 const delegatedProps = reactiveOmit(props, "class");
 const forwarded = useForwardProps(delegatedProps);
 </script>
@@ -19,8 +17,8 @@ const forwarded = useForwardProps(delegatedProps);
     :aria-label="$t('change_language')"
     :class="cn('[&_span]:size-5 flex size-11 shrink-0 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground', props.class)"
   >
-    <slot :locale="locale">
-      <Icon :name="LocaleToIcon[locale]" />
+    <slot>
+      <Icon name="lucide:languages" />
     </slot>
   </Primitive>
 </template>

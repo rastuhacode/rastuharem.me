@@ -3,21 +3,26 @@ const props = defineProps<{
   locale: NuxtLocale;
 }>();
 
-const icon = computed(() => LocaleToIcon[props.locale]);
+const { locale: currentLocale } = useI18n();
+
+const label = computed(() => LocaleLabels[props.locale]);
+const isCurrent = computed(() => props.locale === currentLocale.value);
 </script>
 
 <template>
   <SwitchLocalePathLink
     :locale="locale"
+    :lang="locale"
+    :aria-current="isCurrent ? 'true' : undefined"
     class="flex gap-2 items-center"
   >
+    <span class="w-6 font-mono text-xs font-bold" aria-hidden="true">{{ label.code }}</span>
+    <span>{{ label.name }}</span>
     <Icon
-      :name="icon"
-      class="size-5"
+      v-if="isCurrent"
+      name="lucide:check"
+      class="ml-auto size-4"
+      aria-hidden="true"
     />
-    <span>
-      <template v-if="props.locale === 'en'"> English </template>
-      <template v-if="props.locale === 'ru'"> Русский </template>
-    </span>
   </SwitchLocalePathLink>
 </template>
