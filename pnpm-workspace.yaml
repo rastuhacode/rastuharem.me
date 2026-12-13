@@ -20,7 +20,7 @@ catalogs:
     "@nuxt/icon": ^2.6.2
     "@nuxt/image": ^2.2.1
     "@nuxtjs/color-mode": ^4.1.0
-    "@nuxtjs/i18n": ^10.6.0
+    "@nuxtjs/i18n": ^10.8.0
     "@nuxtjs/robots": ^7.0.2
     "@nuxtjs/sitemap": ^9.1.0
     "@tailwindcss/typography": ^0.5.20
